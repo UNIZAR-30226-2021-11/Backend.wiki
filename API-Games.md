@@ -1,3 +1,29 @@
+# 🔒 Create (and join) a new game
+# Create a new user
+* URL: `{{HOST}}/api/v1/games/{userID}`
+* Method: `POST`
+* URL Params Required: `userID=[integer]`
+* JSON Body: 
+```
+{
+    "name": "lospanas",
+    "public": true
+}
+```
+* Success Response: 
+
+```
+{
+    "game": {
+        "id": 6,
+        "name": "lospanas",
+        "public": true,
+        "players_count": 1,
+        "creation_date": "0001-01-01T00:00:00Z",
+        "end_date": "0001-01-01T00:00:00Z"
+    }
+}
+```
 # 🔒 Returns all public started games
 * URL: `{{HOST}}/api/v1/games/`
 * Method: `GET`
