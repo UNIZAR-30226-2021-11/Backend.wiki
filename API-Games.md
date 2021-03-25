@@ -1,0 +1,24 @@
+# 🔒 Returns all public started games
+* URL: `{{HOST}}/api/v1/games/`
+* Method: `GET`
+* Success Response: 
+```
+{
+    "games": [
+        {
+            "id": 1,
+            "name": "partida1",
+            "players_count": 2,
+            "creation_date": "0001-01-01T00:00:00Z",
+            "end_date": "0001-01-01T00:00:00Z"
+        },
+        {
+            "id": 2,
+            "name": "partida2",
+            "players_count": 2,
+            "creation_date": "0001-01-01T00:00:00Z",
+            "end_date": "0001-01-01T00:00:00Z"
+        }
+    ]
+}
+```
