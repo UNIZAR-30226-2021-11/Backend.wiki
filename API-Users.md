@@ -1,5 +1,4 @@
-# Users
-## Create a new user
+# Create a new user
 * URL: `{{HOST}}/api/v1/users/`
 * Method: `POST`
 * JSON Body: 
@@ -25,7 +24,7 @@
     }
 }
 ```
-## Login
+# Login
 * URL: `{{HOST}}/api/v1/users/login/`
 * Method: `POST`
 * JSON Body: 
@@ -42,7 +41,7 @@
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MX0.Qi0Tc-jTChzascHaZhl0e6rRaCvAS6OJ8RLsI8Y-R78"
 }
 ```
-## 🔒 Response one user by username
+# 🔒 Response one user by username
 * URL: `{{HOST}}/api/v1/users/{username}`
 * Method: `GET`
 * URL Params Required: `username=[string]`
@@ -59,7 +58,7 @@
     }
 }
 ```
-## 🔒 Update a stored user by id
+# 🔒 Update a stored user by id
 * URL: `{{HOST}}/api/v1/users/{id}`
 * Method: `PUT`
 * URL Params Required: `id=[integer]`
@@ -70,8 +69,7 @@
     "location": "Calatayud"
 }
 ```
-
-## 🔒 Remove a stored user by id
+# 🔒 Remove a stored user by id
 * URL: `{{HOST}}/api/v1/users/{id}`
 * Method: `DELETE`
 * URL Params Required: `id=[integer]`
