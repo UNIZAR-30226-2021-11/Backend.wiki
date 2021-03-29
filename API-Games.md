@@ -1,5 +1,4 @@
 # 🔒 Create (and join) a new game
-# Create a new user
 * URL: `{{HOST}}/api/v1/games/{userID}`
 * Method: `POST`
 * URL Params Required: `userID=[integer]`
