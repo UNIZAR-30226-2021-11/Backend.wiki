@@ -38,7 +38,15 @@
 
 ```
 {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MX0.Qi0Tc-jTChzascHaZhl0e6rRaCvAS6OJ8RLsI8Y-R78"
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6OX0.wXdXMGVPP4Dg0WPr-cC--drRXpJxFpeVmvaw1DpEaUA",
+    "user": {
+        "id": 9,
+        "username": "javierherrer",
+        "email": "javier@unizar.es",
+        "location": "Terrer",
+        "created_at": "2021-03-25T12:40:25.942235Z",
+        "updated_at": "2021-03-25T12:40:25.942235Z"
+    }
 }
 ```
 # 🔒 Response one user by username
