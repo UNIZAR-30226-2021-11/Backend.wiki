@@ -47,3 +47,29 @@
     ]
 }
 ```
+# 🔒 Returns all ended games by user
+* URL: `{{HOST}}/api/v1/games/user/{userId}`
+* Method: `GET`
+* URL Params Required: `userID=[integer]`
+* Success Response:
+```
+{
+    "games": [
+        {
+            "id": 7,
+            "name": "lospanas",
+            "winned": true,
+            "points": 3,
+            "creation_date": "0001-01-01T00:00:00Z",
+            "end_date": "2021-04-06T17:43:29Z"
+        },
+        {
+            "id": 9,
+            "name": "losmenas",
+            "points": 5,
+            "creation_date": "0001-01-01T00:00:00Z",
+            "end_date": "2021-04-06T17:58:40Z"
+        }
+    ]
+}
+```
