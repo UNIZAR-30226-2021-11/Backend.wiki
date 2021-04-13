@@ -73,3 +73,37 @@
     ]
 }
 ```
+# 🔒 Returns a game by id
+* URL: `{{HOST}}/api/v1/games/12`
+* Method: `GET`
+* Success Response:
+```
+{
+    "game": {
+        "pairs": [
+            {
+                "id": 12,
+                "users": [
+                    {
+                        "username": "pepe",
+                        "created_at": "0001-01-01T00:00:00Z",
+                        "updated_at": "0001-01-01T00:00:00Z"
+                    }
+                ]
+            },
+            {
+                "id": 13,
+                "users": [
+                    {
+                        "username": "javierherrer",
+                        "created_at": "0001-01-01T00:00:00Z",
+                        "updated_at": "0001-01-01T00:00:00Z"
+                    }
+                ]
+            }
+        ],
+        "creation_date": "0001-01-01T00:00:00Z",
+        "end_date": "0001-01-01T00:00:00Z"
+    }
+}
+```
