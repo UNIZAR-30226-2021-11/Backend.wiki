@@ -5,7 +5,7 @@
 * JSON Body: 
 ```
 {
-    "name": "lospanas",
+    "name": "podemos",
     "public": true
 }
 ```
@@ -14,8 +14,10 @@
 ```
 {
     "game": {
-        "id": 6,
-        "name": "lospanas",
+        "id": 13,
+        "my_pair_id": 14,
+        "my_player_id": 19,
+        "name": "podemos",
         "public": true,
         "players_count": 1,
         "creation_date": "0001-01-01T00:00:00Z",
