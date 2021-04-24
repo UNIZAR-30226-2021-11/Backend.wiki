@@ -12,6 +12,7 @@ Las peticiones `POST`, `GET`, `PUT` o  `DELETE` se deben realizar con el formato
 ```
 {{HOST}} = http://localhost:9000
 ```
+Lógicamente, para ello el servidor Backend debe estar ejecutándose de acuerdo con las instrucciones de instalación del README. O también se puede hacer uso del servidor público de Javier Fuster indicando la IP y puerto.
 
 # Autentificación y JWT
 Las peticiones que contengan el emoticono `🔒` deberán estar acompañadas del **bearer token** que se proporciona al iniciar sesión.
