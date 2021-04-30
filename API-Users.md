@@ -57,12 +57,14 @@
 ```
 {
     "user": {
-        "id": 1,
+        "id": 9,
         "username": "javierherrer",
-        "email": "776609@unizar.es",
+        "email": "javier@unizar.es",
         "location": "Terrer",
-        "created_at": "2021-03-23T12:56:26.573494Z",
-        "updated_at": "2021-03-23T12:56:26.573494Z"
+        "games_won": 10,
+        "games_lost": 9,
+        "created_at": "2021-03-25T12:40:25.942235Z",
+        "updated_at": "2021-03-25T12:40:25.942235Z"
     }
 }
 ```
