@@ -49,6 +49,28 @@
     ]
 }
 ```
+# 🔒 Returns all tournament games
+* URL: `{{HOST}}/api/v1/games/tournament`
+* Method: `GET`
+* Success Response: 
+```
+{
+    "games": [
+        {
+            "id": 14,
+            "name": "tournament_game",
+            "creation_date": "0001-01-01T00:00:00Z",
+            "end_date": "0001-01-01T00:00:00Z"
+        },
+        {
+            "id": 15,
+            "name": "COPY_tournament_game",
+            "creation_date": "0001-01-01T00:00:00Z",
+            "end_date": "0001-01-01T00:00:00Z"
+        }
+    ]
+}
+```
 # 🔒 Returns all ended games by user
 * URL: `{{HOST}}/api/v1/games/user/{userId}`
 * Method: `GET`
