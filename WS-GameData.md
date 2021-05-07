@@ -1,5 +1,5 @@
 # New format
-```
+```json
 {
   "status": "normal",
   "game_state": {
