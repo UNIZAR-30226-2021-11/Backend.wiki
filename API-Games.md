@@ -102,13 +102,16 @@
 * Method: `GET`
 * Success Response:
 ```
- "game": {
+{
+    "game": {
         "pairs": [
             {
-                "id": 14,
+                "id": 20,
                 "users": [
                     {
-                        "username": "juan",
+                        "id": 9,
+                        "username": "javierherrer",
+                        "player_id": 22,
                         "games_won": 0,
                         "games_lost": 0,
                         "created_at": "0001-01-01T00:00:00Z",
@@ -117,8 +120,18 @@
                 ]
             },
             {
-                "id": 15,
-                "users": null
+                "id": 21,
+                "users": [
+                    {
+                        "id": 10,
+                        "username": "javierfuster",
+                        "player_id": 23,
+                        "games_won": 0,
+                        "games_lost": 0,
+                        "created_at": "0001-01-01T00:00:00Z",
+                        "updated_at": "0001-01-01T00:00:00Z"
+                    }
+                ]
             }
         ],
         "creation_date": "0001-01-01T00:00:00Z",
