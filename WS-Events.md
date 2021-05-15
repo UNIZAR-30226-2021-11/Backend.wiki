@@ -81,7 +81,6 @@
 }
 ```
 # Create single game
-¿¿PAIR_ID??
 ```
 {
     "game_id": 1,
