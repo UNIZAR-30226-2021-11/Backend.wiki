@@ -71,3 +71,22 @@
     "event_type": 6,
 }
 ```
+# Vote pause
+```
+{
+    "game_id": 1,
+    "player_id": 1,
+    "vote": true,
+    "event_type": 7,
+}
+```
+# Create single game
+```
+{
+    "game_id": 1,
+    "player_id": 1,
+**    "pair_id": 1,**
+    "username": "javierherrer",
+    "event_type": 8,
+}
+```
