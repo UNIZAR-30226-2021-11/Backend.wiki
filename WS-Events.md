@@ -81,11 +81,11 @@
 }
 ```
 # Create single game
+¿¿PAIR_ID??
 ```
 {
     "game_id": 1,
     "player_id": 1,
-**    "pair_id": 1,**
     "username": "javierherrer",
     "event_type": 8,
 }
