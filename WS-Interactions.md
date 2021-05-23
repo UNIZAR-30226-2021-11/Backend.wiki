@@ -6,3 +6,6 @@
 
 # Pause
 ![Pause](https://user-images.githubusercontent.com/72160400/118370554-7828b900-b5a8-11eb-81f1-371fb70b8d04.png)
+
+#Rejoin
+![Rejoin](https://user-images.githubusercontent.com/72160400/119271155-9de53c00-bc00-11eb-8a72-31f0c4070353.png)
