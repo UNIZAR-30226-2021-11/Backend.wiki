@@ -57,14 +57,29 @@
 {
     "games": [
         {
+            "id": 8,
+            "name": "losmenas",
+            "players_count": 4,
+            "winned": false,
+            "points": 0,
+            "creation_date": "0001-01-01T00:00:00Z",
+            "end_date": "0001-01-01T00:00:00Z"
+        },
+        {
             "id": 14,
             "name": "tournament_game",
+            "players_count": 0,
+            "winned": false,
+            "points": 0,
             "creation_date": "0001-01-01T00:00:00Z",
             "end_date": "0001-01-01T00:00:00Z"
         },
         {
             "id": 15,
             "name": "COPY_tournament_game",
+            "players_count": 1,
+            "winned": false,
+            "points": 0,
             "creation_date": "0001-01-01T00:00:00Z",
             "end_date": "0001-01-01T00:00:00Z"
         }
